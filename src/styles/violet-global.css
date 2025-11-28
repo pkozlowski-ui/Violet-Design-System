@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+/* ===== Violet Design System CSS Custom Properties ===== */
+:root {
+    /* Primary Colors */
+    --violet-primary: #6750A4;
+    --violet-on-primary: #FFFFFF;
+    --violet-primary-container: #EADDFF;
+    --violet-on-primary-container: #21005D;
+
+    /* Secondary Colors */
+    --violet-secondary: #625B71;
+    --violet-on-secondary: #FFFFFF;
+    --violet-secondary-container: #E8DEF8;
+    --violet-on-secondary-container: #1D192B;
+
+    /* Tertiary Colors */
+    --violet-tertiary: #7D5260;
+    --violet-on-tertiary: #FFFFFF;
+    --violet-tertiary-container: #FFD8E4;
+    --violet-on-tertiary-container: #31111D;
+
+    /* Error Colors */
+    --violet-error: #B3261E;
+    --violet-on-error: #FFFFFF;
+    --violet-error-container: #F9DEDC;
+    --violet-on-error-container: #410E0B;
+
+    /* Surface Colors */
+    --violet-surface: #FEF7FF;
+    --violet-on-surface: #1D1B20;
+    --violet-surface-variant: #E7E0EC;
+    --violet-on-surface-variant: #49454F;
+    --violet-surface-dim: #DED8E1;
+    --violet-surface-bright: #FEF7FF;
+    --violet-surface-container-lowest: #FFFFFF;
+    --violet-surface-container-low: #F7F2FA;
+    --violet-surface-container: #F3EDF7;
+    --violet-surface-container-high: #ECE6F0;
+    --violet-surface-container-highest: #E6E0E9;
+
+    /* Outline Colors */
+    --violet-outline: #79747E;
+    --violet-outline-variant: #CAC4D0;
+
+    /* Other Colors */
+    --violet-shadow: #000000;
+    --violet-scrim: #000000;
+    --violet-inverse-surface: #322F35;
+    --violet-inverse-on-surface: #F5EFF7;
+    --violet-inverse-primary: #D0BCFF;
+
+    /* Typography - Outfit Font Family */
+    --violet-font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+
+    /* Display */
+    --violet-display-large: 400 57px/64px var(--violet-font-family);
+    --violet-display-medium: 400 45px/52px var(--violet-font-family);
+    --violet-display-small: 400 36px/44px var(--violet-font-family);
+
+    /* Headline */
+    --violet-headline-large: 400 32px/40px var(--violet-font-family);
+    --violet-headline-medium: 400 28px/36px var(--violet-font-family);
+    --violet-headline-small: 400 24px/32px var(--violet-font-family);
+
+    /* Title */
+    --violet-title-large: 400 22px/28px var(--violet-font-family);
+    --violet-title-medium: 500 16px/24px var(--violet-font-family);
+    --violet-title-small: 500 14px/20px var(--violet-font-family);
+
+    /* Body */
+    --violet-body-large: 400 16px/24px var(--violet-font-family);
+    --violet-body-medium: 400 14px/20px var(--violet-font-family);
+    --violet-body-small: 400 12px/16px var(--violet-font-family);
+
+    /* Label */
+    --violet-label-large: 500 14px/20px var(--violet-font-family);
+    --violet-label-medium: 500 12px/16px var(--violet-font-family);
+    --violet-label-small: 500 11px/16px var(--violet-font-family);
+
+    /* Elevation Shadows */
+    --violet-elevation-0: none;
+    --violet-elevation-1: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+    --violet-elevation-2: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+    --violet-elevation-3: 0px 1px 3px rgba(0, 0, 0, 0.3), 0px 4px 8px 3px rgba(0, 0, 0, 0.15);
+    --violet-elevation-4: 0px 2px 3px rgba(0, 0, 0, 0.3), 0px 6px 10px 4px rgba(0, 0, 0, 0.15);
+    --violet-elevation-5: 0px 4px 4px rgba(0, 0, 0, 0.3), 0px 8px 12px 6px rgba(0, 0, 0, 0.15);
+
+    /* Shape (Corner Radius) */
+    --violet-corner-none: 0px;
+    --violet-corner-extra-small: 4px;
+    --violet-corner-small: 8px;
+    --violet-corner-medium: 12px;
+    --violet-corner-large: 16px;
+    --violet-corner-extra-large: 28px;
+    --violet-corner-full: 9999px;
+
+    /* State Layers (Opacity) */
+    --violet-state-hover: 0.08;
+    --violet-state-focus: 0.12;
+    --violet-state-pressed: 0.12;
+    --violet-state-dragged: 0.16;
+    --violet-state-disabled-container: 0.12;
+    --violet-state-disabled-content: 0.38;
+}
+
+/* ===== Base Styles ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--violet-font-family);
+    font: var(--violet-body-medium);
+    color: var(--violet-on-surface);
+    background-color: var(--violet-surface);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Typography Utilities ===== */
+.violet-display-large {
+    font: var(--violet-display-large);
+}
+
+.violet-display-medium {
+    font: var(--violet-display-medium);
+}
+
+.violet-display-small {
+    font: var(--violet-display-small);
+}
+
+.violet-headline-large {
+    font: var(--violet-headline-large);
+}
+
+.violet-headline-medium {
+    font: var(--violet-headline-medium);
+}
+
+.violet-headline-small {
+    font: var(--violet-headline-small);
+}
+
+.violet-title-large {
+    font: var(--violet-title-large);
+}
+
+.violet-title-medium {
+    font: var(--violet-title-medium);
+}
+
+.violet-title-small {
+    font: var(--violet-title-small);
+}
+
+.violet-body-large {
+    font: var(--violet-body-large);
+}
+
+.violet-body-medium {
+    font: var(--violet-body-medium);
+}
+
+.violet-body-small {
+    font: var(--violet-body-small);
+}
+
+.violet-label-large {
+    font: var(--violet-label-large);
+}
+
+.violet-label-medium {
+    font: var(--violet-label-medium);
+}
+
+.violet-label-small {
+    font: var(--violet-label-small);
+}
+
+/* ===== Focus Styles ===== */
+:focus-visible {
+    outline: 2px solid var(--violet-primary);
+    outline-offset: 2px;
+}
+
+/* ===== Disabled Styles ===== */
+.violet-disabled {
+    opacity: var(--violet-state-disabled-content);
+    pointer-events: none;
+}
+
+/* Utilities */
+
+/* Scrim - used for overlays */
+.violet-scrim {
+    background-color: var(--violet-scrim);
+    opacity: 0.32;
+}
+
+/* Focus Indicator - used for accessibility */
+.violet-focus-indicator {
+    border: 3px solid var(--violet-secondary);
+    border-radius: 2px;
+    box-sizing: border-box;
+    pointer-events: none;
+}
+
+/* Helper for relative positioning when using focus indicator */
+.violet-relative {
+    position: relative;
+}
+
+/* ===== State Layers ===== */
+/* Use these on interactive elements to add hover/focus/pressed states */
+
+.violet-state-layer {
+    position: relative;
+    overflow: hidden;
+}
+
+.violet-state-layer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: currentColor;
+    opacity: 0;
+    transition: opacity 0.2s cubic-bezier(0.2, 0, 0, 1);
+    pointer-events: none;
+    border-radius: inherit;
+}
+
+.violet-state-layer:hover::before {
+    opacity: var(--violet-state-hover);
+}
+
+.violet-state-layer:focus-visible::before {
+    opacity: var(--violet-state-focus);
+}
+
+.violet-state-layer:active::before {
+    opacity: var(--violet-state-pressed);
+}
+
+.violet-state-layer:disabled::before,
+.violet-state-layer.violet-disabled::before {
+    opacity: 0;
+}
+
+/* Ripple effect for clicks */
+@keyframes violet-ripple {
+    0% {
+        transform: scale(0);
+        opacity: var(--violet-state-pressed);
+    }
+
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.violet-ripple {
+    position: absolute;
+    border-radius: 50%;
+    background-color: currentColor;
+    width: 100px;
+    height: 100px;
+    animation: violet-ripple 0.6s ease-out;
+    pointer-events: none;
+}

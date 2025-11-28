@@ -1,0 +1,123 @@
+.violet-navigation-drawer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 360px;
+    background-color: var(--violet-surface-container-low);
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 4px;
+    transition: transform 0.3s cubic-bezier(0.2, 0, 0, 1);
+    z-index: 1200;
+}
+
+.violet-navigation-drawer--modal {
+    transform: translateX(-100%);
+}
+
+.violet-navigation-drawer--modal.violet-navigation-drawer--open {
+    transform: translateX(0);
+}
+
+.violet-navigation-drawer--standard {
+    position: relative;
+    transform: none;
+}
+
+.violet-navigation-drawer__scrim {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--violet-scrim);
+    opacity: 0.32;
+    z-index: 1100;
+    animation: scrim-fade-in 0.3s cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes scrim-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 0.32;
+    }
+}
+
+.violet-navigation-drawer-item {
+    width: 100%;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 24px 16px 16px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    color: var(--violet-on-surface-variant);
+    border-radius: 28px;
+    position: relative;
+    overflow: hidden;
+}
+
+.violet-navigation-drawer-item__indicator {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background-color: var(--violet-secondary-container);
+    border-radius: 28px;
+    z-index: 0;
+}
+
+.violet-navigation-drawer-item__icon {
+    position: relative;
+    z-index: 1;
+    color: inherit;
+}
+
+.violet-navigation-drawer-item__label {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    font-family: Outfit, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+}
+
+.violet-navigation-drawer-item__badge {
+    position: relative;
+    z-index: 1;
+    font-family: Outfit, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.violet-navigation-drawer-item--selected {
+    color: var(--violet-on-secondary-container);
+}
+
+.violet-navigation-drawer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.violet-navigation-drawer-section__title {
+    padding: 16px 28px 8px;
+    font-family: Outfit, sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--violet-on-surface-variant);
+}

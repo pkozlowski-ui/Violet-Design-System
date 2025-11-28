@@ -1,0 +1,74 @@
+.violet-badge-container {
+    position: relative;
+    display: inline-flex;
+}
+
+.violet-badge {
+    position: absolute;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--violet-font-family);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 16px;
+    box-sizing: border-box;
+}
+
+/* Position badges */
+.violet-badge {
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+}
+
+/* Small variant (default) */
+.violet-badge--small {
+    min-width: 16px;
+    height: 16px;
+    font-size: 11px;
+}
+
+/* Large variant */
+.violet-badge--large {
+    min-width: 24px;
+    height: 24px;
+    padding: 0 6px;
+    font-size: 14px;
+    line-height: 24px;
+    border-radius: 12px;
+}
+
+/* Dot variant */
+.violet-badge--dot {
+    min-width: 6px;
+    width: 6px;
+    height: 6px;
+    padding: 0;
+    border-radius: 50%;
+}
+
+/* Color variants */
+.violet-badge--error {
+    background-color: var(--violet-error);
+    color: var(--violet-on-error);
+}
+
+.violet-badge--primary {
+    background-color: var(--violet-primary);
+    color: var(--violet-on-primary);
+}
+
+.violet-badge--secondary {
+    background-color: var(--violet-secondary);
+    color: var(--violet-on-secondary);
+}
+
+.violet-badge--tertiary {
+    background-color: var(--violet-tertiary);
+    color: var(--violet-on-tertiary);
+}

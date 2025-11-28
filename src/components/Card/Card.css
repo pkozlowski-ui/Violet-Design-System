@@ -1,0 +1,82 @@
+.violet-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--violet-corner-medium);
+    overflow: hidden;
+    transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.violet-card__content {
+    position: relative;
+    z-index: 1;
+    padding: 16px;
+}
+
+.violet-card__state-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    transition: opacity 0.2s cubic-bezier(0.2, 0, 0, 1);
+    pointer-events: none;
+}
+
+/* ===== Elevated Card ===== */
+.violet-card--elevated {
+    background-color: var(--violet-surface-container-low);
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-card--elevated.violet-card--clickable:hover {
+    box-shadow: var(--violet-elevation-2);
+}
+
+.violet-card--elevated.violet-card--clickable:active {
+    box-shadow: var(--violet-elevation-1);
+}
+
+/* ===== Filled Card ===== */
+.violet-card--filled {
+    background-color: var(--violet-surface-container-highest);
+    box-shadow: none;
+}
+
+/* ===== Outlined Card ===== */
+.violet-card--outlined {
+    background-color: var(--violet-surface);
+    border: 1px solid var(--violet-outline-variant);
+    box-shadow: none;
+}
+
+/* ===== Clickable Card ===== */
+.violet-card--clickable {
+    cursor: pointer;
+    border: none;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+}
+
+.violet-card--clickable .violet-card__state-layer {
+    background-color: var(--violet-on-surface);
+}
+
+.violet-card--clickable:hover .violet-card__state-layer {
+    opacity: var(--violet-state-hover);
+}
+
+.violet-card--clickable:focus-visible .violet-card__state-layer {
+    opacity: var(--violet-state-focus);
+}
+
+.violet-card--clickable:active .violet-card__state-layer {
+    opacity: var(--violet-state-pressed);
+}
+
+.violet-card--clickable:focus-visible {
+    outline: 2px solid var(--violet-primary);
+    outline-offset: 2px;
+}

@@ -1,0 +1,238 @@
+.violet-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font: var(--violet-label-large);
+    font-weight: 500;
+    letter-spacing: 0.1px;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    transition: box-shadow 0.2s cubic-bezier(0.2, 0, 0, 1);
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.violet-button__state-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.2s cubic-bezier(0.2, 0, 0, 1);
+    pointer-events: none;
+}
+
+.violet-button:hover .violet-button__state-layer {
+    opacity: var(--violet-state-hover);
+}
+
+.violet-button:focus-visible .violet-button__state-layer {
+    opacity: var(--violet-state-focus);
+}
+
+.violet-button:active .violet-button__state-layer {
+    opacity: var(--violet-state-pressed);
+}
+
+.violet-button__label {
+    position: relative;
+    z-index: 1;
+}
+
+.violet-button__icon {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    font-size: 18px;
+}
+
+/* ===== Button Sizes ===== */
+.violet-button--small {
+    height: 32px;
+    padding: 0 16px;
+    border-radius: var(--violet-corner-small);
+}
+
+.violet-button--small.violet-button--with-icon {
+    padding-left: 12px;
+    padding-right: 16px;
+}
+
+.violet-button--medium {
+    height: 40px;
+    padding: 0 24px;
+    border-radius: var(--violet-corner-large);
+}
+
+.violet-button--medium.violet-button--with-icon {
+    padding-left: 16px;
+    padding-right: 24px;
+}
+
+.violet-button--large {
+    height: 48px;
+    padding: 0 28px;
+    border-radius: var(--violet-corner-extra-large);
+}
+
+.violet-button--large.violet-button--with-icon {
+    padding-left: 20px;
+    padding-right: 28px;
+}
+
+/* ===== Filled Button (Primary) ===== */
+.violet-button--filled {
+    background-color: var(--violet-primary);
+    color: var(--violet-on-primary);
+    box-shadow: var(--violet-elevation-0);
+}
+
+.violet-button--filled .violet-button__state-layer {
+    background-color: var(--violet-on-primary);
+}
+
+.violet-button--filled:hover {
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-button--filled:focus-visible {
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-button--filled:active {
+    box-shadow: var(--violet-elevation-0);
+}
+
+/* ===== Outlined Button ===== */
+.violet-button--outlined {
+    background-color: transparent;
+    color: var(--violet-primary);
+    border: 1px solid var(--violet-outline);
+    box-shadow: none;
+}
+
+.violet-button--outlined .violet-button__state-layer {
+    background-color: var(--violet-primary);
+}
+
+/* ===== Text Button ===== */
+.violet-button--text {
+    background-color: transparent;
+    color: var(--violet-primary);
+    box-shadow: none;
+}
+
+.violet-button--text .violet-button__state-layer {
+    background-color: var(--violet-primary);
+}
+
+/* ===== Elevated Button ===== */
+.violet-button--elevated {
+    background-color: var(--violet-surface-container-low);
+    color: var(--violet-primary);
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-button--elevated .violet-button__state-layer {
+    background-color: var(--violet-primary);
+}
+
+.violet-button--elevated:hover {
+    box-shadow: var(--violet-elevation-2);
+}
+
+.violet-button--elevated:focus-visible {
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-button--elevated:active {
+    box-shadow: var(--violet-elevation-1);
+}
+
+/* ===== Tonal Button (Filled Tonal) ===== */
+.violet-button--tonal {
+    background-color: var(--violet-secondary-container);
+    color: var(--violet-on-secondary-container);
+    box-shadow: var(--violet-elevation-0);
+}
+
+.violet-button--tonal .violet-button__state-layer {
+    background-color: var(--violet-on-secondary-container);
+}
+
+.violet-button--tonal:hover {
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-button--tonal:focus-visible {
+    box-shadow: var(--violet-elevation-0);
+}
+
+.violet-button--tonal:active {
+    box-shadow: var(--violet-elevation-0);
+}
+
+/* ===== Disabled State ===== */
+.violet-button--disabled,
+.violet-button:disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.violet-button--filled.violet-button--disabled,
+.violet-button--filled:disabled {
+    background-color: rgba(29, 27, 32, 0.12);
+    color: rgba(29, 27, 32, 0.38);
+    box-shadow: none;
+}
+
+.violet-button--outlined.violet-button--disabled,
+.violet-button--outlined:disabled {
+    border-color: rgba(29, 27, 32, 0.12);
+    color: rgba(29, 27, 32, 0.38);
+}
+
+.violet-button--text.violet-button--disabled,
+.violet-button--text:disabled {
+    color: rgba(29, 27, 32, 0.38);
+}
+
+.violet-button--elevated.violet-button--disabled,
+.violet-button--elevated:disabled {
+    background-color: rgba(29, 27, 32, 0.12);
+    color: rgba(29, 27, 32, 0.38);
+    box-shadow: none;
+}
+
+.violet-button--tonal.violet-button--disabled,
+.violet-button--tonal:disabled {
+    background-color: rgba(29, 27, 32, 0.12);
+    color: rgba(29, 27, 32, 0.38);
+    box-shadow: none;
+}
+
+/* ===== Focus Ring ===== */
+.violet-button:focus-visible {
+    outline: none;
+}
+
+.violet-button:focus-visible::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border: 2px solid var(--violet-primary);
+    border-radius: inherit;
+    pointer-events: none;
+}

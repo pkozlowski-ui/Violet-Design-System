@@ -1,0 +1,52 @@
+.violet-avatar-group {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+}
+
+.violet-avatar-group__item {
+    position: relative;
+    display: inline-flex;
+    transition: transform 0.2s ease;
+}
+
+.violet-avatar-group__item:not(:first-child) {
+    margin-left: var(--avatar-spacing, -8px);
+}
+
+.violet-avatar-group__item:hover {
+    transform: translateY(-2px);
+    z-index: 100 !important;
+}
+
+.violet-avatar-group__item .violet-avatar {
+    border: 2px solid var(--violet-surface);
+    box-sizing: border-box;
+}
+
+.violet-avatar-group__overflow {
+    display: inline-flex;
+}
+
+.violet-avatar-group__overflow-content {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--violet-surface-variant);
+    color: var(--violet-on-surface-variant);
+    border: 2px solid var(--violet-surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Outfit, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.violet-avatar-group__overflow-content:hover {
+    background-color: var(--violet-surface-variant);
+    opacity: 0.8;
+}

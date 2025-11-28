@@ -1,0 +1,70 @@
+.violet-bottom-app-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    width: 100%;
+    height: 80px;
+    box-sizing: border-box;
+    color: var(--violet-on-surface);
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.violet-bottom-app-bar__navigation {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.violet-bottom-app-bar__fab {
+    margin-left: auto;
+}
+
+/* Container Colors */
+.violet-bottom-app-bar--surface {
+    background-color: var(--violet-surface);
+}
+
+.violet-bottom-app-bar--surface-container {
+    background-color: var(--violet-surface-container);
+}
+
+.violet-bottom-app-bar--primary {
+    background-color: var(--violet-primary);
+    color: var(--violet-on-primary);
+}
+
+.violet-bottom-app-bar--secondary {
+    background-color: var(--violet-secondary);
+    color: var(--violet-on-secondary);
+}
+
+.violet-bottom-app-bar--tertiary {
+    background-color: var(--violet-tertiary);
+    color: var(--violet-on-tertiary);
+}
+
+/* Elevation */
+.violet-bottom-app-bar--elevation-0 {
+    box-shadow: var(--violet-elevation-0);
+}
+
+.violet-bottom-app-bar--elevation-1 {
+    box-shadow: var(--violet-elevation-1);
+}
+
+.violet-bottom-app-bar--elevation-2 {
+    box-shadow: var(--violet-elevation-2);
+}
+
+.violet-bottom-app-bar--elevation-3 {
+    box-shadow: var(--violet-elevation-3);
+}
+
+.violet-bottom-app-bar--elevation-4 {
+    box-shadow: var(--violet-elevation-4);
+}
+
+.violet-bottom-app-bar--elevation-5 {
+    box-shadow: var(--violet-elevation-5);
+}

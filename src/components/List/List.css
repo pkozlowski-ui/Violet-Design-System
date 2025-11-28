@@ -1,0 +1,98 @@
+.violet-list {
+    width: 100%;
+    background-color: var(--violet-surface);
+}
+
+.violet-list-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    min-height: 56px;
+    color: var(--violet-on-surface);
+    text-align: left;
+    border: none;
+    background: transparent;
+}
+
+.violet-list-item--interactive {
+    cursor: pointer;
+    position: relative;
+}
+
+.violet-list-item--selected {
+    background-color: var(--violet-secondary-container);
+    color: var(--violet-on-secondary-container);
+}
+
+.violet-list-item__leading {
+    flex-shrink: 0;
+    color: var(--violet-on-surface-variant);
+}
+
+.violet-list-item__leading--image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.violet-list-item__content {
+    flex: 1;
+    min-width: 0;
+}
+
+.violet-list-item__headline {
+    font-family: Outfit, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    color: inherit;
+}
+
+.violet-list-item__supporting-text {
+    font-family: Outfit, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.25px;
+    color: var(--violet-on-surface-variant);
+    margin-top: 4px;
+}
+
+.violet-list-item__trailing {
+    flex-shrink: 0;
+    color: var(--violet-on-surface-variant);
+}
+
+.violet-list-item__trailing-text {
+    flex-shrink: 0;
+    font-family: Outfit, sans-serif;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.4px;
+    color: var(--violet-on-surface-variant);
+}
+
+.violet-list-divider {
+    height: 1px;
+    background-color: var(--violet-outline-variant);
+    margin: 0;
+}
+
+.violet-list-divider--inset {
+    margin-left: 56px;
+}
+
+/* Three-line variant */
+.violet-list-item--three-line {
+    align-items: flex-start;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.violet-list-item--three-line .violet-list-item__leading {
+    margin-top: 4px;
+}

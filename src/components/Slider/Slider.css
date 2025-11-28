@@ -1,0 +1,104 @@
+.violet-slider-container {
+    width: 100%;
+    padding: 20px 0;
+}
+
+.violet-slider {
+    position: relative;
+    width: 100%;
+    height: 44px;
+    display: flex;
+    align-items: center;
+}
+
+.violet-slider__track {
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background-color: var(--violet-surface-variant);
+    border-radius: 2px;
+    pointer-events: none;
+}
+
+.violet-slider__track-active {
+    position: absolute;
+    height: 100%;
+    background-color: var(--violet-primary);
+    border-radius: 2px;
+    transition: width 0.1s ease;
+}
+
+.violet-slider__input {
+    position: absolute;
+    width: 100%;
+    height: 44px;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+    margin: 0;
+}
+
+.violet-slider__input:disabled {
+    cursor: not-allowed;
+}
+
+.violet-slider__thumb {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: var(--violet-primary);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    transition: transform 0.1s ease, box-shadow 0.2s ease;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.violet-slider__input:hover~.violet-slider__thumb {
+    transform: translateX(-50%) scale(1.1);
+}
+
+.violet-slider__input:active~.violet-slider__thumb {
+    transform: translateX(-50%) scale(1.2);
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.violet-slider__input:disabled~.violet-slider__thumb {
+    background-color: var(--violet-on-surface);
+    opacity: 0.38;
+}
+
+.violet-slider__input:disabled~.violet-slider__track-active {
+    background-color: var(--violet-on-surface);
+    opacity: 0.38;
+}
+
+.violet-slider__value-label {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--violet-primary);
+    color: var(--violet-on-primary);
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: var(--violet-font-family);
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.violet-slider__value-label::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid var(--violet-primary);
+}
