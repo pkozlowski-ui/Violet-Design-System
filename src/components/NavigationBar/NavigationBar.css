@@ -6,6 +6,8 @@
     height: 80px;
     background-color: var(--violet-surface-container);
     border-top: 1px solid var(--violet-outline-variant);
+    z-index: 1000;
+    position: relative;
 }
 
 .violet-navigation-bar-item {

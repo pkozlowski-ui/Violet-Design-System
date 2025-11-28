@@ -36,12 +36,16 @@
     /* Display Large */
     line-height: 64px;
     font-weight: 400;
-    padding: 8px 12px;
+    padding: 8px 0;
     border-radius: 8px;
     border: none;
     background: transparent;
     color: var(--violet-on-surface);
     cursor: pointer;
+    width: 96px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .violet-time-picker__time-btn--active {
